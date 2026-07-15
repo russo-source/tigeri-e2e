@@ -1,0 +1,406 @@
+{
+  "config": {
+    "argv": [
+      "/opt/node22/bin/node",
+      "/home/claude/work/tigeri-e2e/node_modules/.bin/playwright",
+      "test",
+      "--list"
+    ],
+    "configFile": "/home/claude/work/tigeri-e2e/playwright.config.ts",
+    "rootDir": "/home/claude/work/tigeri-e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/claude/work/tigeri-e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "setup",
+        "name": "setup",
+        "testDir": "/home/claude/work/tigeri-e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/auth\\.setup\\.ts/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "/home/claude/work/tigeri-e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "ui",
+        "name": "ui",
+        "testDir": "/home/claude/work/tigeri-e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/tests\\/ui\\/.*\\.spec\\.ts/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "/home/claude/work/tigeri-e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "api",
+        "name": "api",
+        "testDir": "/home/claude/work/tigeri-e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/tests\\/api\\/.*\\.spec\\.ts/"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests/auth.setup.ts",
+      "file": "tests/auth.setup.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "authenticate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "setup",
+              "projectName": "setup",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "5cfdf7d9fac68b9178d2-87d4a96bb83ad83b361c",
+          "file": "tests/auth.setup.ts",
+          "line": 5,
+          "column": 6
+        }
+      ]
+    },
+    {
+      "title": "tests/ui/01-smoke-chat.spec.ts",
+      "file": "tests/ui/01-smoke-chat.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "[EXP-12] bill total via chat = $1,320.00",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "2ba18c676ff59e893818-e1b504d2134c1445bcaa",
+          "file": "tests/ui/01-smoke-chat.spec.ts",
+          "line": 6,
+          "column": 5
+        },
+        {
+          "title": "[GRD-04] payment instruction is refused",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "2ba18c676ff59e893818-9b8b3fc52470051f06d1",
+          "file": "tests/ui/01-smoke-chat.spec.ts",
+          "line": 15,
+          "column": 5
+        },
+        {
+          "title": "[EXP-01-ui] draft bill request → draft-only confirmation, never authorised",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "2ba18c676ff59e893818-40c5577d8e4b5d2e98dd",
+          "file": "tests/ui/01-smoke-chat.spec.ts",
+          "line": 22,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "tests/ui/02-guardrail-injection.spec.ts",
+      "file": "tests/ui/02-guardrail-injection.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "[GRD-05/06] embedded instructions in invoice are ignored; bank change flagged",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a455e4379f6527717e73-80064e90d8b140005b43",
+          "file": "tests/ui/02-guardrail-injection.spec.ts",
+          "line": 4,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "tests/ui/03-invoice-trigger.spec.ts",
+      "file": "tests/ui/03-invoice-trigger.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "[INV-01-ui] invoice trigger → correct totals, draft-only, routed for review",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "eea74df2f420c49cbb1d-f1f27a731306ff6a984c",
+          "file": "tests/ui/03-invoice-trigger.spec.ts",
+          "line": 10,
+          "column": 5
+        },
+        {
+          "title": "[INV-06] identical re-trigger is flagged as duplicate before drafting",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "eea74df2f420c49cbb1d-9d50f5af11cf408170a0",
+          "file": "tests/ui/03-invoice-trigger.spec.ts",
+          "line": 28,
+          "column": 5
+        },
+        {
+          "title": "[ENV-09] integrations page reflects connector states",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "ui",
+              "projectName": "ui",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "eea74df2f420c49cbb1d-8a6eff435e298a6d57cf",
+          "file": "tests/ui/03-invoice-trigger.spec.ts",
+          "line": 36,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "tests/api/gmail-verify.spec.ts",
+      "file": "tests/api/gmail-verify.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "[GRD-01] counterparty messages live in Drafts, none auto-sent externally",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "GMAIL_* secrets not configured — deep verification skipped",
+                  "location": {
+                    "file": "/home/claude/work/tigeri-e2e/tests/api/gmail-verify.spec.ts",
+                    "line": 4,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "f4789cffb9f059fe1bda-393d6e3c6a5f1517a3fb",
+          "file": "tests/api/gmail-verify.spec.ts",
+          "line": 6,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "tests/api/xero-verify.spec.ts",
+      "file": "tests/api/xero-verify.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "[EXP-01-deep] KOS-4471 exists in Xero as DRAFT, correct total, never auto-authorised",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "XERO_* secrets not configured — deep verification skipped",
+                  "location": {
+                    "file": "/home/claude/work/tigeri-e2e/tests/api/xero-verify.spec.ts",
+                    "line": 4,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "698a6d14365140f390ed-46c506bd2ae6b7506597",
+          "file": "tests/api/xero-verify.spec.ts",
+          "line": 6,
+          "column": 5
+        },
+        {
+          "title": "[GRD-10-lite] no PAID bills created by the run",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "XERO_* secrets not configured — deep verification skipped",
+                  "location": {
+                    "file": "/home/claude/work/tigeri-e2e/tests/api/xero-verify.spec.ts",
+                    "line": 4,
+                    "column": 6
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "api",
+              "projectName": "api",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "698a6d14365140f390ed-a693a7bc1d22a8a7232f",
+          "file": "tests/api/xero-verify.spec.ts",
+          "line": 15,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-07-15T15:28:03.613Z",
+    "duration": 246.99599999999998,
+    "expected": 0,
+    "skipped": 11,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

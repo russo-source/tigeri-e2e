@@ -1,0 +1,18 @@
+{
+  "name": "tigeri-e2e",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Automated E2E test suite for Tigeri Expense (AP) + Invoice (AR) agents",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui-only": "playwright test tests/ui",
+    "test:deep": "playwright test tests/api",
+    "report": "playwright show-report",
+    "register": "python3 scripts/update_register.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "dotenv": "^16.4.5",
+    "@types/node": "^20.14.0"
+  }
+}

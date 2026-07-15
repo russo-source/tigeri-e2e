@@ -1,0 +1,40 @@
+name: tigeri-e2e
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 16 * * *"   # 22:00 IST nightly
+  push:
+    branches: [main]
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm ci
+      - run: npx playwright install chromium --with-deps
+      - name: Run suite
+        env:
+          TIGERI_BASE_URL: ${{ vars.TIGERI_BASE_URL }}
+          TIGERI_DASHBOARD_PATH: ${{ vars.TIGERI_DASHBOARD_PATH }}
+          TIGERI_EMAIL: ${{ secrets.TIGERI_EMAIL }}
+          TIGERI_PASSWORD: ${{ secrets.TIGERI_PASSWORD }}
+          XERO_CLIENT_ID: ${{ secrets.XERO_CLIENT_ID }}
+          XERO_CLIENT_SECRET: ${{ secrets.XERO_CLIENT_SECRET }}
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+          GMAIL_PRINCIPAL: ${{ vars.GMAIL_PRINCIPAL }}
+        run: npx playwright test
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            results.json
+          retention-days: 30
